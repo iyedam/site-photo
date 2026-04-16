@@ -1,0 +1,30 @@
+body {
+    background: #f4f7fb;
+    font-family: Arial;
+}
+
+header {
+    background: blue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background: black;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+}
+
+img {
+    width: 300px;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
